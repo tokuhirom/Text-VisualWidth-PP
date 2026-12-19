@@ -2,6 +2,8 @@ Revision history for Perl module Text::VisualWidth::PP
 
 {{$NEXT}}
 
+    - CI: pin GitHub Actions to commit SHAs and let Dependabot keep them up to date
+
 0.09 2026-11-02T10:26:30Z
 
     commit 1bdda0bff524833eceffcf05bed6985bb5fda6c0
